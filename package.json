@@ -1,0 +1,17 @@
+{
+  "name": "course-end-project-report",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generate the vulnerability assessment course-end project report",
+  "scripts": {
+    "extract": "node extract-pdf-images.js",
+    "build": "node build-report.js",
+    "presentation": "node build-presentation.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.82",
+    "pdfjs-dist": "^5.4.296",
+    "pptxgenjs": "^4.0.1",
+    "sharp": "^0.34.5"
+  }
+}
